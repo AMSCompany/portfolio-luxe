@@ -94,10 +94,10 @@ export default function Footer() {
               <span className="relative z-10 font-bold">Get a Quote</span>
             </a>
             <a
-              href="mailto:akhtar.sami@example.com"
+              href="mailto:s6mivsp@gmail.com"
               className="font-cinzel text-xs tracking-widest px-10 py-4 border border-gold/35 text-cream/60 hover:text-gold hover:border-gold/60 transition-all duration-300"
             >
-              akhtar.sami@example.com
+              s6mivsp@gmail.com
             </a>
           </div>
         </motion.div>

@@ -221,7 +221,7 @@ export default function Hero() {
               className="flex flex-wrap gap-4"
             >
               <a
-                href="mailto:akhtar.sami@example.com"
+                href="mailto:s6mivsp@gmail.com"
                 className="group relative font-cinzel text-xs tracking-widest px-8 py-4 overflow-hidden"
                 style={{ background: 'linear-gradient(135deg, #C8A86B, #8A7348)', color: '#0C0C0E' }}
               >

@@ -184,7 +184,7 @@ export default function Services() {
             Ready to elevate your business online?
           </p>
           <a
-            href="mailto:akhtar.sami@example.com"
+            href="mailto:s6mivsp@gmail.com"
             className="inline-block font-cinzel text-xs tracking-widest px-10 py-4 border border-gold/40 text-gold hover:bg-gold/8 hover:border-gold/70 transition-all duration-300"
           >
             Start a Conversation

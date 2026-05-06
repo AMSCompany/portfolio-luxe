@@ -170,7 +170,7 @@ export default function Pricing() {
 
             {/* CTA */}
             <a
-              href="mailto:akhtar.sami@example.com?subject=Pack%20Starter%20%E2%80%94%20Start%20my%20project"
+              href="mailto:s6mivsp@gmail.com?subject=Pack%20Starter%20%E2%80%94%20Start%20my%20project"
               className="group/btn relative block w-full text-center font-cinzel text-xs tracking-[0.25em] font-bold py-4 overflow-hidden uppercase transition-transform duration-300 hover:-translate-y-0.5"
               style={{ background: 'linear-gradient(135deg, #E2C98A, #C8A86B, #8A7348)', color: '#0C0C0E' }}
             >

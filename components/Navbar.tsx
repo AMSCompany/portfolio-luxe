@@ -83,7 +83,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="mailto:akhtar.sami@example.com"
+            href="mailto:s6mivsp@gmail.com"
             className="font-cinzel text-xs tracking-widest px-5 py-2.5 border border-gold/40 text-gold hover:bg-gold/10 hover:border-gold/70 transition-all duration-300"
           >
             Get a Quote
@@ -136,7 +136,7 @@ export default function Navbar() {
                 </motion.a>
               ))}
               <motion.a
-                href="mailto:akhtar.sami@example.com"
+                href="mailto:s6mivsp@gmail.com"
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: navLinks.length * 0.07 }}
