@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #C8A86B;
+  --gold-light: #E2C98A;
+  --obsidian: #0C0C0E;
+  --cream: #F2EBD9;
+  --emerald: #2D6A4F;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--obsidian);
+  color: var(--cream);
+  font-family: var(--font-dmsans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Mughal tiled background overlay */
+.mughal-bg-overlay {
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpolygon points='40%2C8 45%2C28 63%2C17 52%2C35 72%2C40 52%2C45 63%2C63 45%2C52 40%2C72 28%2C52 17%2C63 28%2C45 8%2C40 28%2C35 17%2C17 35%2C28' fill='none' stroke='%23C8A86B' stroke-width='0.5' opacity='0.09'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 80px 80px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Gold gradient text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #E2C98A 0%, #C8A86B 40%, #8A7348 70%, #C8A86B 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gold-shimmer {
+  background: linear-gradient(90deg, #8A7348 0%, #E2C98A 30%, #C8A86B 50%, #E2C98A 70%, #8A7348 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Gold divider line */
+.gold-divider {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+/* Section label */
+.section-label {
+  font-family: var(--font-cinzel), serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  opacity: 0.8;
+}
+
+/* Card base */
+.card-base {
+  background: #17171C;
+  border: 1px solid rgba(200, 168, 107, 0.1);
+  border-top: 1px solid rgba(200, 168, 107, 0.35);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-base::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at top center, rgba(200, 168, 107, 0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.card-base:hover {
+  border-color: rgba(200, 168, 107, 0.3);
+  border-top-color: rgba(200, 168, 107, 0.7);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--obsidian);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 168, 107, 0.3);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 168, 107, 0.5);
+}
+
+/* Selection */
+::selection {
+  background: rgba(200, 168, 107, 0.2);
+  color: var(--cream);
+}
